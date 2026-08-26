@@ -1,0 +1,13 @@
+# RStudio / R build artifacts
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+*.Rcheck/
+
+# Package build output
+/*.tar.gz
+/*.tgz
+
+# DS_Store / System files
+.DS_Store

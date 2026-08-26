@@ -1,0 +1,15 @@
+Package: krabbymac
+Title: Analyze Big Mac vs Krabby Patty Price Index
+Version: 0.1.0
+Authors@R: person("George", "Essam", email = "georgesamer05@gmail.com", role = c("aut", "cre"))
+Description: An R package to load, process, and analyze comparative price index data between the Big Mac and Krabby Patty from 2002 to 2018.
+License: MIT + file LICENSE
+Encoding: UTF-8
+RoxygenNote: 7.2.3
+Imports:
+    tidyverse,
+    readr,
+    dplyr,
+    ggplot2
+Video: https://youtu.be/WvHbJ2k28C4
+

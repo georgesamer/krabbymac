@@ -1,0 +1,6 @@
+export(get_burger_data)
+export(calc_burger_index)
+export(plot_burger_trends)
+import(dplyr)
+import(ggplot2)
+import(readr)
